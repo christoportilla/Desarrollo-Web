@@ -1,0 +1,562 @@
+[
+  {
+    "id": 1,
+    "artista": "The Beatles",
+    "album": "Abbey Road",
+    "anio": 1969,
+    "precio": 149.9,
+    "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Beatles_Abbey_Road_album_cover.jpg/500px-The_Beatles_Abbey_Road_album_cover.jpg"
+  },
+  {
+    "id": 2,
+    "artista": "The Beatles",
+    "album": "Sgt. Pepper's Lonely Hearts Club Band",
+    "anio": 1967,
+    "precio": 149.9,
+    "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg/500px-Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg"
+  },
+  {
+    "id": 3,
+    "artista": "The Rolling Stones",
+    "album": "Let It Bleed",
+    "anio": 1969,
+    "precio": 139.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/c/c0/LetitbleedRS.jpg"
+  },
+  {
+    "id": 4,
+    "artista": "The Jimi Hendrix Experience",
+    "album": "Are You Experienced",
+    "anio": 1967,
+    "precio": 139.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/1/17/AreyouexpUK.jpg"
+  },
+  {
+    "id": 5,
+    "artista": "The Doors",
+    "album": "The Doors",
+    "anio": 1967,
+    "precio": 129.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/9/98/TheDoorsTheDoorsalbumcover.jpg"
+  },
+  {
+    "id": 6,
+    "artista": "Led Zeppelin",
+    "album": "Led Zeppelin",
+    "anio": 1969,
+    "precio": 144.9,
+    "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Led_Zeppelin_-_Led_Zeppelin_cover.jpg/500px-Led_Zeppelin_-_Led_Zeppelin_cover.jpg"
+  },
+  {
+    "id": 7,
+    "artista": "The Who",
+    "album": "Tommy",
+    "anio": 1969,
+    "precio": 159.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/1/19/Tommyalbumcover.jpg"
+  },
+  {
+    "id": 8,
+    "artista": "Cream",
+    "album": "Disraeli Gears",
+    "anio": 1967,
+    "precio": 124.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/c/cb/DisraeliGears.jpg"
+  },
+  {
+    "id": 9,
+    "artista": "The Velvet Underground & Nico",
+    "album": "The Velvet Underground & Nico",
+    "anio": 1967,
+    "precio": 134.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/0/0c/Velvet_Underground_and_Nico.jpg"
+  },
+  {
+    "id": 10,
+    "artista": "Bob Dylan",
+    "album": "Highway 61 Revisited",
+    "anio": 1965,
+    "precio": 119.9,
+    "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Bob_Dylan_-_Highway_61_Revisited.jpg/500px-Bob_Dylan_-_Highway_61_Revisited.jpg"
+  },
+  {
+    "id": 11,
+    "artista": "Led Zeppelin",
+    "album": "Led Zeppelin IV",
+    "anio": 1971,
+    "precio": 149.9,
+    "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Zeppelin_IV.jpg/500px-Zeppelin_IV.jpg"
+  },
+  {
+    "id": 12,
+    "artista": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "anio": 1973,
+    "precio": 159.9,
+    "imagen": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f6/The_Dark_Side_of_the_Moon_cover.jpeg/500px-The_Dark_Side_of_the_Moon_cover.jpeg"
+  },
+  {
+    "id": 13,
+    "artista": "Queen",
+    "album": "A Night at the Opera",
+    "anio": 1975,
+    "precio": 144.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/4/4d/Queen_A_Night_At_The_Opera.png"
+  },
+  {
+    "id": 14,
+    "artista": "The Rolling Stones",
+    "album": "Sticky Fingers",
+    "anio": 1971,
+    "precio": 139.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/5/57/The_Rolling_Stones_-_Sticky_Fingers.png"
+  },
+  {
+    "id": 15,
+    "artista": "Black Sabbath",
+    "album": "Paranoid",
+    "anio": 1970,
+    "precio": 129.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/6/64/Black_Sabbath_-_Paranoid.jpg"
+  },
+  {
+    "id": 16,
+    "artista": "Fleetwood Mac",
+    "album": "Rumours",
+    "anio": 1977,
+    "precio": 134.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/f/fb/FMacRumours.PNG"
+  },
+  {
+    "id": 17,
+    "artista": "Eagles",
+    "album": "Hotel California",
+    "anio": 1976,
+    "precio": 129.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/4/49/Hotelcalifornia.jpg"
+  },
+  {
+    "id": 18,
+    "artista": "Deep Purple",
+    "album": "Machine Head",
+    "anio": 1972,
+    "precio": 124.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/0/00/Machine_Head_album_cover.jpg"
+  },
+  {
+    "id": 19,
+    "artista": "AC/DC",
+    "album": "Highway to Hell",
+    "anio": 1979,
+    "precio": 129.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/a/ac/Acdc_Highway_to_Hell.JPG"
+  },
+  {
+    "id": 20,
+    "artista": "The Clash",
+    "album": "London Calling",
+    "anio": 1979,
+    "precio": 154.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/0/00/TheClashLondonCallingalbumcover.jpg"
+  },
+  {
+    "id": 21,
+    "artista": "AC/DC",
+    "album": "Back in Black",
+    "anio": 1980,
+    "precio": 134.9,
+    "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/AC-DC_-_Back_In_Black_%28original_1980_album_cover_with_embossed_lettering%29.jpg/500px-AC-DC_-_Back_In_Black_%28original_1980_album_cover_with_embossed_lettering%29.jpg"
+  },
+  {
+    "id": 22,
+    "artista": "Guns N' Roses",
+    "album": "Appetite for Destruction",
+    "anio": 1987,
+    "precio": 139.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/6/60/GunsnRosesAppetiteforDestructionalbumcover.jpg"
+  },
+  {
+    "id": 23,
+    "artista": "Bon Jovi",
+    "album": "Slippery When Wet",
+    "anio": 1986,
+    "precio": 119.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/a/ab/Bon_jovi_slippery_when_wet.jpg"
+  },
+  {
+    "id": 24,
+    "artista": "U2",
+    "album": "The Joshua Tree",
+    "anio": 1987,
+    "precio": 129.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/6/6b/The_Joshua_Tree.png"
+  },
+  {
+    "id": 25,
+    "artista": "Metallica",
+    "album": "Master of Puppets",
+    "anio": 1986,
+    "precio": 144.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b2/Metallica_-_Master_of_Puppets_cover.jpg"
+  },
+  {
+    "id": 26,
+    "artista": "Bruce Springsteen",
+    "album": "Born in the U.S.A.",
+    "anio": 1984,
+    "precio": 124.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/3/31/BruceBorn1984.JPG"
+  },
+  {
+    "id": 27,
+    "artista": "Def Leppard",
+    "album": "Hysteria",
+    "anio": 1987,
+    "precio": 119.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/4/40/Def_Leppard_-_Hysteria_%28vinyl_version%29.jpg"
+  },
+  {
+    "id": 28,
+    "artista": "Van Halen",
+    "album": "1984",
+    "anio": 1984,
+    "precio": 124.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/5/5f/Van_Halen_-_1984.jpg"
+  },
+  {
+    "id": 29,
+    "artista": "The Cure",
+    "album": "Disintegration",
+    "anio": 1989,
+    "precio": 149.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b8/CureDisintegration.jpg"
+  },
+  {
+    "id": 30,
+    "artista": "Iron Maiden",
+    "album": "The Number of the Beast",
+    "anio": 1982,
+    "precio": 134.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/3/32/IronMaiden_NumberOfBeast.jpg"
+  },
+  {
+    "id": 31,
+    "artista": "Nirvana",
+    "album": "Nevermind",
+    "anio": 1991,
+    "precio": 139.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b7/NirvanaNevermindalbumcover.jpg"
+  },
+  {
+    "id": 32,
+    "artista": "Pearl Jam",
+    "album": "Ten",
+    "anio": 1991,
+    "precio": 129.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/6/6f/Pearl_Jam_Ten_Alt_Cover.jpg"
+  },
+  {
+    "id": 33,
+    "artista": "Metallica",
+    "album": "Metallica",
+    "anio": 1991,
+    "precio": 159.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/2/2c/Metallica_-_Metallica_cover.jpg"
+  },
+  {
+    "id": 34,
+    "artista": "Red Hot Chili Peppers",
+    "album": "Blood Sugar Sex Magik",
+    "anio": 1991,
+    "precio": 149.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/5/5e/RHCP-BSSM.jpg"
+  },
+  {
+    "id": 35,
+    "artista": "Radiohead",
+    "album": "OK Computer",
+    "anio": 1997,
+    "precio": 154.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/b/ba/Radioheadokcomputer.png"
+  },
+  {
+    "id": 36,
+    "artista": "Oasis",
+    "album": "(What's the Story) Morning Glory?",
+    "anio": 1995,
+    "precio": 144.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b1/Oasis_-_%28What%27s_The_Story%29_Morning_Glory_album_cover.jpg"
+  },
+  {
+    "id": 37,
+    "artista": "Soundgarden",
+    "album": "Superunknown",
+    "anio": 1994,
+    "precio": 149.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/3/3a/Superunknown.jpg"
+  },
+  {
+    "id": 38,
+    "artista": "Foo Fighters",
+    "album": "The Colour and the Shape",
+    "anio": 1997,
+    "precio": 139.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/0/0d/FooFighters-TheColourAndTheShape.jpg"
+  },
+  {
+    "id": 39,
+    "artista": "Green Day",
+    "album": "Dookie",
+    "anio": 1994,
+    "precio": 119.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/4/4b/Green_Day_-_Dookie_cover.jpg"
+  },
+  {
+    "id": 40,
+    "artista": "The Smashing Pumpkins",
+    "album": "Siamese Dream",
+    "anio": 1993,
+    "precio": 144.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/4/44/SmashingPumpkins-SiameseDream.jpg"
+  },
+  {
+    "id": 41,
+    "artista": "The Strokes",
+    "album": "Is This It",
+    "anio": 2001,
+    "precio": 129.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/0/09/The_Strokes_-_Is_This_It_cover.png"
+  },
+  {
+    "id": 42,
+    "artista": "The White Stripes",
+    "album": "Elephant",
+    "anio": 2003,
+    "precio": 139.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a8/Elephant%2C_The_White_Stripes_Original.jpg"
+  },
+  {
+    "id": 43,
+    "artista": "Linkin Park",
+    "album": "Hybrid Theory",
+    "anio": 2000,
+    "precio": 134.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/2/2a/Linkin_Park_Hybrid_Theory_Album_Cover.jpg"
+  },
+  {
+    "id": 44,
+    "artista": "Green Day",
+    "album": "American Idiot",
+    "anio": 2004,
+    "precio": 139.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/e/ed/Green_Day_-_American_Idiot_album_cover.png"
+  },
+  {
+    "id": 45,
+    "artista": "Queens of the Stone Age",
+    "album": "Songs for the Deaf",
+    "anio": 2002,
+    "precio": 144.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/0/01/Queens_of_the_Stone_Age_-_Songs_for_the_Deaf.png"
+  },
+  {
+    "id": 46,
+    "artista": "Muse",
+    "album": "Absolution",
+    "anio": 2003,
+    "precio": 149.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b4/Muse_-_Absolution_Cover_UK.jpg"
+  },
+  {
+    "id": 47,
+    "artista": "Arctic Monkeys",
+    "album": "Whatever People Say I Am, That's What I'm Not",
+    "anio": 2006,
+    "precio": 124.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/8/88/Whatever_People_Say_I_Am%2C_That%27s_What_I%27m_Not_%282006_Arctic_Monkeys_album%29.jpg"
+  },
+  {
+    "id": 48,
+    "artista": "The Killers",
+    "album": "Hot Fuss",
+    "anio": 2004,
+    "precio": 119.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/1/17/The_Killers_-_Hot_Fuss.png"
+  },
+  {
+    "id": 49,
+    "artista": "Radiohead",
+    "album": "Kid A",
+    "anio": 2000,
+    "precio": 159.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/0/02/Radioheadkida.png"
+  },
+  {
+    "id": 50,
+    "artista": "System of a Down",
+    "album": "Toxicity",
+    "anio": 2001,
+    "precio": 134.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/6/64/SystemofaDownToxicityalbumcover.jpg"
+  },
+  {
+    "id": 51,
+    "artista": "Arctic Monkeys",
+    "album": "AM",
+    "anio": 2013,
+    "precio": 129.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/0/04/Arctic_Monkeys_-_AM.png"
+  },
+  {
+    "id": 52,
+    "artista": "The Black Keys",
+    "album": "El Camino",
+    "anio": 2011,
+    "precio": 124.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/9/92/The_Black_Keys_El_Camino_Album_Cover.jpg"
+  },
+  {
+    "id": 53,
+    "artista": "Tame Impala",
+    "album": "Currents",
+    "anio": 2015,
+    "precio": 164.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/9/9b/Tame_Impala_-_Currents.png"
+  },
+  {
+    "id": 54,
+    "artista": "Queens of the Stone Age",
+    "album": "...Like Clockwork",
+    "anio": 2013,
+    "precio": 144.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/1/16/Queens_of_the_Stone_Age_-_%E2%80%A6Like_Clockwork.png"
+  },
+  {
+    "id": 55,
+    "artista": "Foo Fighters",
+    "album": "Wasting Light",
+    "anio": 2011,
+    "precio": 134.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/0/05/Foo_Fighters_Wasting_Light_Album_Cover.jpg"
+  },
+  {
+    "id": 56,
+    "artista": "Ghost",
+    "album": "Meliora",
+    "anio": 2015,
+    "precio": 139.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/3/3d/Meliora.JPG"
+  },
+  {
+    "id": 57,
+    "artista": "Royal Blood",
+    "album": "Royal Blood",
+    "anio": 2014,
+    "precio": 119.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b0/Royal_Blood_-_Royal_Blood_%28Artwork%29.jpg"
+  },
+  {
+    "id": 58,
+    "artista": "Greta Van Fleet",
+    "album": "Anthem of the Peaceful Army",
+    "anio": 2018,
+    "precio": 129.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/3/32/GretaVanFleet_AnthemOfThePeacefulArmy.jpg"
+  },
+  {
+    "id": 59,
+    "artista": "Muse",
+    "album": "Drones",
+    "anio": 2015,
+    "precio": 134.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/4/44/MuseDronesCover.jpg"
+  },
+  {
+    "id": 60,
+    "artista": "Jack White",
+    "album": "Blunderbuss",
+    "anio": 2012,
+    "precio": 129.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/0/09/Jack_White_Blunderbuss_cover.jpg"
+  },
+  {
+    "id": 61,
+    "artista": "Foo Fighters",
+    "album": "Medicine at Midnight",
+    "anio": 2021,
+    "precio": 139.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/2/2f/Medicine_at_Midnight.jpeg"
+  },
+  {
+    "id": 62,
+    "artista": "Måneskin",
+    "album": "Teatro d'ira: Vol. I",
+    "anio": 2021,
+    "precio": 119.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/1/10/M%C3%A5neskin_-_Teatro_d%27ira_Vol._1.png"
+  },
+  {
+    "id": 63,
+    "artista": "Ghost",
+    "album": "Impera",
+    "anio": 2022,
+    "precio": 149.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b0/Ghost_-_Impera.jpg"
+  },
+  {
+    "id": 64,
+    "artista": "The Rolling Stones",
+    "album": "Hackney Diamonds",
+    "anio": 2023,
+    "precio": 159.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/9/90/The_Rolling_Stones_-_Hackney_Diamonds.jpg"
+  },
+  {
+    "id": 65,
+    "artista": "Foo Fighters",
+    "album": "But Here We Are",
+    "anio": 2023,
+    "precio": 144.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a8/Foo_Fighters_-_But_Here_We_Are.png"
+  },
+  {
+    "id": 66,
+    "artista": "Queens of the Stone Age",
+    "album": "In Times New Roman...",
+    "anio": 2023,
+    "precio": 144.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/8/8f/Queens_of_the_Stone_Age_-_In_Times_New_Roman....png"
+  },
+  {
+    "id": 67,
+    "artista": "Greta Van Fleet",
+    "album": "Starcatcher",
+    "anio": 2023,
+    "precio": 134.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/6/6b/Starcatcher_Greta_Van_Fleet.jpg"
+  },
+  {
+    "id": 68,
+    "artista": "Royal Blood",
+    "album": "Typhoons",
+    "anio": 2021,
+    "precio": 124.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/1/1a/Royal_Blood_-_Typhoons.png"
+  },
+  {
+    "id": 69,
+    "artista": "Metallica",
+    "album": "72 Seasons",
+    "anio": 2023,
+    "precio": 169.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/0/08/72_Seasons.jpg"
+  },
+  {
+    "id": 70,
+    "artista": "Fontaines D.C.",
+    "album": "Romance",
+    "anio": 2024,
+    "precio": 139.9,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/3/31/Romance_Fontaines_D.C._album_cover.jpg"
+  }
+]
